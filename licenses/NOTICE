@@ -1,0 +1,11 @@
+LindaAI
+Copyright 2026 Evgeny Romanov (SkyCatsLab)
+
+Developed with assistance from OpenAI ChatGPT. ChatGPT is a development tool,
+not a copyright owner or a separately redistributed runtime library.
+
+Speech recognition models: Alpha Cephei Inc. The included English model's
+README states: Copyright 2020 Alpha Cephei Inc.
+
+See licenses/THIRD_PARTY_NOTICES.md for other third-party attributions,
+model-provenance limitations and hosted API conditions.

@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Линда</string>
+    <string name="chatgpt_monitor_description">Позволяет Линде распознавать элементы интерфейса ChatGPT и нажимать кнопки для запуска и завершения голосового разговора. Доступ может позволить службе читать содержимое окон ChatGPT.</string>
+</resources>
